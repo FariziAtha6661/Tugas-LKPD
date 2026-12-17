@@ -34,6 +34,9 @@ while ($baris = mysqli_fetch_assoc($hasil)) {
     <td> <?php echo $baris['id_user']; ?> </td>
     <td> <?php echo $baris['username']; ?> </td>
     <td> <?php echo $baris['role']; ?> </td>
+    <td>
+      <a href="hapus.php?id=<?php echo $baris['id_user']; ?>"onclick="return confirm('Yakin ingin menghapus dataini?')">Hapus</a>
+    </td>
 </tr>
 <?php
 }
